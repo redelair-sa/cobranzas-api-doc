@@ -403,7 +403,7 @@ paths:
   /deleteinvoice:
     post:
       summary: DeleteInvoice
-      description: "Eliminar una factura de una empresa, identificada por su ID externo (el mismo `Invoice_ID` enviado en SetInvoices).\r\n<br/> <br/>\r\n**¡ATENCIÓN!**: Esta operación elimina la factura junto con sus pagos y archivos adjuntos, y no es posible recuperarlos"
+      description: "Eliminar una factura de una empresa, identificada por su ID externo (el mismo `Invoice_ID` enviado en SetInvoices).\r\n<br/> <br/>\r\n**¡ATENCIÓN!**: Esta operación elimina la factura junto con sus pagos, archivos adjuntos, mensajes y metas asociadas, y no es posible recuperarlos. Luego del borrado se recalculan el saldo del cliente y sus segmentos"
       operationId: post-deleteinvoice
       requestBody:
         content:
